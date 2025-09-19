@@ -17,7 +17,7 @@ class PostNotifier extends _$PostNotifier {
     state = AsyncValue.loading();
 
     try {
-      final post = await repository.getById(id);
+      final post = await repository.get(id);
       state = AsyncValue.data(post);
     } catch (e, stackTrace) {
       state = AsyncValue.error(e, stackTrace);

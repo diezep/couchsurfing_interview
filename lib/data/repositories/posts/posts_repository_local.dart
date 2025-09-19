@@ -22,9 +22,15 @@ class PostsRepositoryLocal
   String get path => Assets.posts;
 
   @override
-  FutureOr<Post> getById(int id) async {
+  FutureOr<Post> get(int id) async {
     await Future.delayed(Duration(milliseconds: 200));
-    int index = storage.indexWhere((user) => user.id == id);
+    int index = storage.indexWhere((post) => post.id == id);
     return storage[index];
+  }
+
+  @override
+  FutureOr<List<Post>> byAuthorId(int id) async {
+    await Future.delayed(Duration(milliseconds: 200));
+    return storage.where((post) => post.authorId == id).toList();
   }
 }

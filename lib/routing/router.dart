@@ -18,5 +18,12 @@ GoRouter router = GoRouter(
         return PostScreen(id: int.parse(id));
       },
     ),
+    GoRoute(
+      path: Routes.user(':id'),
+      builder: (context, state) {
+        String id = state.pathParameters['id']!;
+        return PostScreen(id: int.parse(id));
+      },
+    ),
   ],
 );
