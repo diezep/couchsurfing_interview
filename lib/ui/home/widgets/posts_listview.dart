@@ -1,7 +1,9 @@
+import 'package:couchsurfing_interview/routing/routes.dart';
+import 'package:couchsurfing_interview/ui/core/widgets/post_card.dart';
 import 'package:couchsurfing_interview/ui/home/notifiers/posts_notifier.dart';
-import 'package:couchsurfing_interview/ui/home/widgets/post_card.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:go_router/go_router.dart';
 
 class PostsListview extends ConsumerWidget {
   const PostsListview({super.key});
@@ -25,7 +27,10 @@ class PostsListview extends ConsumerWidget {
 
     return ListView.builder(
       itemCount: posts.length,
-      itemBuilder: (context, index) => PostCard(post: posts[index]),
+      itemBuilder: (context, index) => PostCard(
+        onTap: () => GoRouter.of(context).push(Routes.post(posts[index].id)),
+        post: posts[index],
+      ),
     );
   }
 }

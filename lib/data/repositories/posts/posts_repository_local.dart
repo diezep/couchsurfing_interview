@@ -20,4 +20,11 @@ class PostsRepositoryLocal
 
   @override
   String get path => Assets.posts;
+
+  @override
+  FutureOr<Post> getById(int id) async {
+    await Future.delayed(Duration(milliseconds: 200));
+    int index = storage.indexWhere((user) => user.id == id);
+    return storage[index];
+  }
 }

@@ -2,25 +2,25 @@
   {
     "id": 0,
     "authorId": 0,
-    "description": null,
+    "description": "Lorem Ipsum is simply dummy text.",
     "photoUrl": "https://picsum.photos/id/237/400/200"
   },
   {
     "id": 1,
     "authorId": 1,
-    "description": null,
+    "description": "It is a long established fact that a reader will be distracted.",
     "photoUrl": "https://picsum.photos/id/100/400/200"
   },
   {
     "id": 2,
     "authorId": 2,
-    "description": null,
+    "description": "There are many variations of passages of Lorem Ipsum.",
     "photoUrl": "https://picsum.photos/id/300/400/200"
   },
   {
     "id": 3,
     "authorId": 1,
-    "description": null,
+    "description": "The standard chunk of Lorem Ipsum used.",
     "photoUrl": "https://picsum.photos/id/400/400/200"
   }
 ]

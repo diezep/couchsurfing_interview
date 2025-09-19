@@ -3,13 +3,15 @@ import 'package:couchsurfing_interview/domain/models/post/post.dart';
 import 'package:flutter/material.dart';
 
 class PostCard extends StatelessWidget {
-  const PostCard({super.key, required this.post});
+  const PostCard({super.key, required this.post, this.onTap});
 
+  final VoidCallback? onTap;
   final Post post;
 
   @override
   Widget build(BuildContext context) {
     return ListTile(
+      onTap: onTap,
       title: Text(post.description ?? 'No description'),
       subtitle: Container(
         height: 200,
