@@ -1,5 +1,6 @@
 import 'dart:async';
 
+import 'package:couchsurfing_interview/configs/assets.dart';
 import 'package:couchsurfing_interview/data/repositories/posts/posts_repository.dart';
 import 'package:couchsurfing_interview/data/services/local_storage_service.dart';
 import 'package:couchsurfing_interview/domain/models/post/post.dart';
@@ -18,5 +19,5 @@ class PostsRepositoryLocal
   JsonConverterFunction<Post> get fromMapConverter => Post.fromJson;
 
   @override
-  String get path => throw UnimplementedError();
+  String get path => Assets.posts;
 }
