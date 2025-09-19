@@ -1,6 +1,26 @@
-[{
-  "id": 0,
-  "authorId": 0,
-  "description": null,
-  "photoUrl": "https://picsum.photos/id/237/400/200"
-}]
+[
+  {
+    "id": 0,
+    "authorId": 0,
+    "description": null,
+    "photoUrl": "https://picsum.photos/id/237/400/200"
+  },
+  {
+    "id": 1,
+    "authorId": 1,
+    "description": null,
+    "photoUrl": "https://picsum.photos/id/100/400/200"
+  },
+  {
+    "id": 2,
+    "authorId": 2,
+    "description": null,
+    "photoUrl": "https://picsum.photos/id/300/400/200"
+  },
+  {
+    "id": 3,
+    "authorId": 1,
+    "description": null,
+    "photoUrl": "https://picsum.photos/id/400/400/200"
+  }
+]

@@ -1,5 +1,5 @@
-import 'package:couchsurfing_interview/configs/assets.dart';
 import 'package:couchsurfing_interview/ui/home/notifiers/posts_notifier.dart';
+import 'package:couchsurfing_interview/ui/home/widgets/post_card.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
@@ -25,18 +25,7 @@ class PostsListview extends ConsumerWidget {
 
     return ListView.builder(
       itemCount: posts.length,
-      itemBuilder: (context, index) {
-        return ListTile(
-          title: Text(posts[index].description ?? 'No description'),
-          subtitle: Container(
-            height: 200,
-            child: FadeInImage(
-              placeholder: AssetImage(Assets.loadingGif),
-              image: NetworkImage(posts[index].photoUrl),
-            ),
-          ),
-        );
-      },
+      itemBuilder: (context, index) => PostCard(post: posts[index]),
     );
   }
 }
