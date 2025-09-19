@@ -1,6 +1,6 @@
-import 'package:couchsurfing_interview/ui/core/widgets/post_card.dart';
 import 'package:couchsurfing_interview/ui/post/notifiers/post_notifier.dart';
 import 'package:couchsurfing_interview/ui/post/widgets/post_appbar.dart';
+import 'package:couchsurfing_interview/ui/post/widgets/post_details.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
@@ -30,7 +30,7 @@ class PostScreen extends ConsumerWidget {
 
     return Scaffold(
       appBar: PostAppBar(post: post),
-      body: PostCard(post: post),
+      body: PostDetails(post: post),
     );
   }
 }

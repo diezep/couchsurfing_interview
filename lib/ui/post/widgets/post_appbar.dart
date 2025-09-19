@@ -6,7 +6,7 @@ class PostAppBar extends StatelessWidget implements PreferredSizeWidget {
   final Post post;
   @override
   Widget build(BuildContext context) {
-    return AppBar(centerTitle: false, title: Text('${post.id}'));
+    return AppBar(centerTitle: false, title: Text('Post'));
   }
 
   @override

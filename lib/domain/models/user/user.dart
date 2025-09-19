@@ -8,6 +8,7 @@ abstract class User with _$User {
   const factory User({
     required int id,
     required String username,
+    required String photoURL,
     List<int>? friends,
   }) = _User;
 

@@ -1,1 +1,21 @@
-[]
+[
+  {
+    "id": 0,
+    "username": "diezep",
+    "photoURL": "https://picsum.photos/21",
+    "friends": []
+  },
+  {
+    "id": 1,
+    "username": "diego",
+    "friends": [],
+    "photoURL": "https://picsum.photos/22"
+
+  },
+  {
+    "id": 2,
+    "username": "zepeda",
+    "photoURL": "https://picsum.photos/23",
+    "friends": []
+  }
+]

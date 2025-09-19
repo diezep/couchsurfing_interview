@@ -9,53 +9,58 @@ part of 'posts_notifier.dart';
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // ignore_for_file: type=lint, type=warning
 
-@ProviderFor(PostsNotifier)
-const postsProvider = PostsNotifierProvider._();
+@ProviderFor(FeedPostsNotifier)
+const feedPostsProvider = FeedPostsNotifierProvider._();
 
-final class PostsNotifierProvider
-    extends $NotifierProvider<PostsNotifier, AsyncValue<List<Post>>> {
-  const PostsNotifierProvider._()
+final class FeedPostsNotifierProvider
+    extends $NotifierProvider<FeedPostsNotifier, AsyncValue<List<FeedPost>>> {
+  const FeedPostsNotifierProvider._()
     : super(
         from: null,
         argument: null,
         retry: null,
-        name: r'postsProvider',
+        name: r'feedPostsProvider',
         isAutoDispose: true,
         dependencies: null,
         $allTransitiveDependencies: null,
       );
 
   @override
-  String debugGetCreateSourceHash() => _$postsNotifierHash();
+  String debugGetCreateSourceHash() => _$feedPostsNotifierHash();
 
   @$internal
   @override
-  PostsNotifier create() => PostsNotifier();
+  FeedPostsNotifier create() => FeedPostsNotifier();
 
   /// {@macro riverpod.override_with_value}
-  Override overrideWithValue(AsyncValue<List<Post>> value) {
+  Override overrideWithValue(AsyncValue<List<FeedPost>> value) {
     return $ProviderOverride(
       origin: this,
-      providerOverride: $SyncValueProvider<AsyncValue<List<Post>>>(value),
+      providerOverride: $SyncValueProvider<AsyncValue<List<FeedPost>>>(value),
     );
   }
 }
 
-String _$postsNotifierHash() => r'71fd19993f53d99983e9a61d5ce2da17f6ba770d';
+String _$feedPostsNotifierHash() => r'c4e8bdef3ced8a5025a96cbcf7988055899a1680';
 
-abstract class _$PostsNotifier extends $Notifier<AsyncValue<List<Post>>> {
-  AsyncValue<List<Post>> build();
+abstract class _$FeedPostsNotifier
+    extends $Notifier<AsyncValue<List<FeedPost>>> {
+  AsyncValue<List<FeedPost>> build();
   @$mustCallSuper
   @override
   void runBuild() {
     final created = build();
     final ref =
-        this.ref as $Ref<AsyncValue<List<Post>>, AsyncValue<List<Post>>>;
+        this.ref
+            as $Ref<AsyncValue<List<FeedPost>>, AsyncValue<List<FeedPost>>>;
     final element =
         ref.element
             as $ClassProviderElement<
-              AnyNotifier<AsyncValue<List<Post>>, AsyncValue<List<Post>>>,
-              AsyncValue<List<Post>>,
+              AnyNotifier<
+                AsyncValue<List<FeedPost>>,
+                AsyncValue<List<FeedPost>>
+              >,
+              AsyncValue<List<FeedPost>>,
               Object?,
               Object?
             >;
